@@ -117,26 +117,26 @@
 
 ไฟล์ทั้งหมดอยู่ในโฟลเดอร์ [`weeks/`](weeks) แยกตามสัปดาห์ เอกสารประกอบการสอนประกอบด้วยใบเตรียมการสอน เนื้อหา แบบฝึกหัดท้ายบท และเอกสารอ้างอิง ส่วนใบงานมีเกณฑ์การให้คะแนนอยู่ท้ายใบงาน
 
-| สัปดาห์ | หัวข้อ | เอกสารประกอบการสอน | ใบงาน |
+| สัปดาห์ | หัวข้อ | เอกสารการสอน | ใบงาน |
 |:---:|---|:---:|:---:|
-| 1 | 1.1 หลักการของโปรแกรมประยุกต์บนอุปกรณ์เคลื่อนที่และเครื่องมือพัฒนา | [📄 PDF](weeks/week-01/ENGCE307_W01_lecture.pdf) | [🧪 ใบงานที่ 1](weeks/week-01/ENGCE307_Lab01.pdf) |
-| 2 | 1.2 ภาษา Dart สำหรับการพัฒนาโปรแกรมประยุกต์ | [📄 PDF](weeks/week-02/ENGCE307_W02_lecture.pdf) | [🧪 ใบงานที่ 2](weeks/week-02/ENGCE307_Lab02.pdf) |
-| 3 | 2.1 วิดเจ็ตและโครงสร้างของโปรแกรมประยุกต์ Flutter | [📄 PDF](weeks/week-03/ENGCE307_W03_lecture.pdf) | [🧪 ใบงานที่ 3](weeks/week-03/ENGCE307_Lab03.pdf) |
-| 4 | 2.2 การจัดวางเลย์เอาต์ | [📄 PDF](weeks/week-04/ENGCE307_W04_lecture.pdf) | [🧪 ใบงานที่ 4](weeks/week-04/ENGCE307_Lab04.pdf) |
-| 5 | 2.3 การรับข้อมูลจากผู้ใช้และวิดเจ็ตแบบมีสถานะ | [📄 PDF](weeks/week-05/ENGCE307_W05_lecture.pdf) | [🧪 ใบงานที่ 5](weeks/week-05/ENGCE307_Lab05.pdf) |
-| 6 | 2.4 การนำทางระหว่างหน้าจอและการออกแบบที่ปรับตามหน้าจอ | [📄 PDF](weeks/week-06/ENGCE307_W06_lecture.pdf) | [🧪 ใบงานที่ 6](weeks/week-06/ENGCE307_Lab06.pdf) |
-| 7 | 2.5 ธีม แอนิเมชัน และการเข้าถึง | [📄 PDF](weeks/week-07/ENGCE307_W07_lecture.pdf) | [🧪 ใบงานที่ 7](weeks/week-07/ENGCE307_Lab07.pdf) |
-| 8 | 3.1 การจัดการสถานะของโปรแกรมประยุกต์ | [📄 PDF](weeks/week-08/ENGCE307_W08_lecture.pdf) | [🧪 ใบงานที่ 8](weeks/week-08/ENGCE307_Lab08.pdf) |
-| 9 | **สอบกลางภาค** | [📄 PDF](weeks/week-09/ENGCE307_W09_lecture.pdf) | — |
-| 10 | 3.2 สถาปัตยกรรมโปรแกรมประยุกต์และการจัดเก็บข้อมูลในเครื่อง | [📄 PDF](weeks/week-10/ENGCE307_W10_lecture.pdf) | [🧪 ใบงานที่ 9](weeks/week-10/ENGCE307_Lab09.pdf) |
-| 11 | 4.1 การเชื่อมต่อเครือข่ายและเว็บเซอร์วิส | [📄 PDF](weeks/week-11/ENGCE307_W11_lecture.pdf) | [🧪 ใบงานที่ 10](weeks/week-11/ENGCE307_Lab10.pdf) |
-| 12 | 4.2 บริการคลาวด์สำหรับโปรแกรมประยุกต์บนอุปกรณ์เคลื่อนที่ | [📄 PDF](weeks/week-12/ENGCE307_W12_lecture.pdf) | [🧪 ใบงานที่ 11](weeks/week-12/ENGCE307_Lab11.pdf) |
-| 13 | 4.3 การเชื่อมต่อกับฮาร์ดแวร์และแพลตฟอร์มของอุปกรณ์ | [📄 PDF](weeks/week-13/ENGCE307_W13_lecture.pdf) | [🧪 ใบงานที่ 12](weeks/week-13/ENGCE307_Lab12.pdf) |
-| 14 | 5.1 การจำลอง การดีบัก และการทดสอบโปรแกรมประยุกต์ | [📄 PDF](weeks/week-14/ENGCE307_W14_lecture.pdf) | [🧪 ใบงานที่ 13](weeks/week-14/ENGCE307_Lab13.pdf) |
-| 15 | 6.1 ประสิทธิภาพ ความปลอดภัย และการเผยแพร่โปรแกรมประยุกต์ | [📄 PDF](weeks/week-15/ENGCE307_W15_lecture.pdf) | [🧪 ใบงานที่ 14](weeks/week-15/ENGCE307_Lab14.pdf) |
-| 16 | 6.2 แนวโน้มเทคโนโลยีและการบูรณาการโครงงานโปรแกรมประยุกต์ | [📄 PDF](weeks/week-16/ENGCE307_W16_lecture.pdf) | [🧪 ใบงานที่ 15](weeks/week-16/ENGCE307_Lab15.pdf) |
-| 17 | **ทบทวนบทเรียน** | [📄 PDF](weeks/week-17/ENGCE307_W17_lecture.pdf) | — |
-| 18 | **สอบปลายภาค** | [📄 PDF](weeks/week-18/ENGCE307_W18_lecture.pdf) | — |
+| 1 | 1.1 หลักการของโปรแกรมประยุกต์บนอุปกรณ์เคลื่อนที่และเครื่องมือพัฒนา | [Lec‑01](weeks/week-01/ENGCE307_W01_lecture.pdf) | [ใบงาน‑1](weeks/week-01/ENGCE307_Lab01.pdf) |
+| 2 | 1.2 ภาษา Dart สำหรับการพัฒนาโปรแกรมประยุกต์ | [Lec‑02](weeks/week-02/ENGCE307_W02_lecture.pdf) | [ใบงาน‑2](weeks/week-02/ENGCE307_Lab02.pdf) |
+| 3 | 2.1 วิดเจ็ตและโครงสร้างของโปรแกรมประยุกต์ Flutter | [Lec‑03](weeks/week-03/ENGCE307_W03_lecture.pdf) | [ใบงาน‑3](weeks/week-03/ENGCE307_Lab03.pdf) |
+| 4 | 2.2 การจัดวางเลย์เอาต์ | [Lec‑04](weeks/week-04/ENGCE307_W04_lecture.pdf) | [ใบงาน‑4](weeks/week-04/ENGCE307_Lab04.pdf) |
+| 5 | 2.3 การรับข้อมูลจากผู้ใช้และวิดเจ็ตแบบมีสถานะ | [Lec‑05](weeks/week-05/ENGCE307_W05_lecture.pdf) | [ใบงาน‑5](weeks/week-05/ENGCE307_Lab05.pdf) |
+| 6 | 2.4 การนำทางระหว่างหน้าจอและการออกแบบที่ปรับตามหน้าจอ | [Lec‑06](weeks/week-06/ENGCE307_W06_lecture.pdf) | [ใบงาน‑6](weeks/week-06/ENGCE307_Lab06.pdf) |
+| 7 | 2.5 ธีม แอนิเมชัน และการเข้าถึง | [Lec‑07](weeks/week-07/ENGCE307_W07_lecture.pdf) | [ใบงาน‑7](weeks/week-07/ENGCE307_Lab07.pdf) |
+| 8 | 3.1 การจัดการสถานะของโปรแกรมประยุกต์ | [Lec‑08](weeks/week-08/ENGCE307_W08_lecture.pdf) | [ใบงาน‑8](weeks/week-08/ENGCE307_Lab08.pdf) |
+| 9 | **สอบกลางภาค** | [Lec‑09](weeks/week-09/ENGCE307_W09_lecture.pdf) | — |
+| 10 | 3.2 สถาปัตยกรรมโปรแกรมประยุกต์และการจัดเก็บข้อมูลในเครื่อง | [Lec‑10](weeks/week-10/ENGCE307_W10_lecture.pdf) | [ใบงาน‑9](weeks/week-10/ENGCE307_Lab09.pdf) |
+| 11 | 4.1 การเชื่อมต่อเครือข่ายและเว็บเซอร์วิส | [Lec‑11](weeks/week-11/ENGCE307_W11_lecture.pdf) | [ใบงาน‑10](weeks/week-11/ENGCE307_Lab10.pdf) |
+| 12 | 4.2 บริการคลาวด์สำหรับโปรแกรมประยุกต์บนอุปกรณ์เคลื่อนที่ | [Lec‑12](weeks/week-12/ENGCE307_W12_lecture.pdf) | [ใบงาน‑11](weeks/week-12/ENGCE307_Lab11.pdf) |
+| 13 | 4.3 การเชื่อมต่อกับฮาร์ดแวร์และแพลตฟอร์มของอุปกรณ์ | [Lec‑13](weeks/week-13/ENGCE307_W13_lecture.pdf) | [ใบงาน‑12](weeks/week-13/ENGCE307_Lab12.pdf) |
+| 14 | 5.1 การจำลอง การดีบัก และการทดสอบโปรแกรมประยุกต์ | [Lec‑14](weeks/week-14/ENGCE307_W14_lecture.pdf) | [ใบงาน‑13](weeks/week-14/ENGCE307_Lab13.pdf) |
+| 15 | 6.1 ประสิทธิภาพ ความปลอดภัย และการเผยแพร่โปรแกรมประยุกต์ | [Lec‑15](weeks/week-15/ENGCE307_W15_lecture.pdf) | [ใบงาน‑14](weeks/week-15/ENGCE307_Lab14.pdf) |
+| 16 | 6.2 แนวโน้มเทคโนโลยีและการบูรณาการโครงงานโปรแกรมประยุกต์ | [Lec‑16](weeks/week-16/ENGCE307_W16_lecture.pdf) | [ใบงาน‑15](weeks/week-16/ENGCE307_Lab15.pdf) |
+| 17 | **ทบทวนบทเรียน** | [Lec‑17](weeks/week-17/ENGCE307_W17_lecture.pdf) | — |
+| 18 | **สอบปลายภาค** | [Lec‑18](weeks/week-18/ENGCE307_W18_lecture.pdf) | — |
 
 ## ตำราและเอกสารอ้างอิง
 
