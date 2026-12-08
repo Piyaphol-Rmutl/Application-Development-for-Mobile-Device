@@ -10,6 +10,7 @@
 - [กำหนดการสอนรายสัปดาห์](#กำหนดการสอนรายสัปดาห์)
 - [เอกสารการสอนและใบงานรายสัปดาห์](#เอกสารการสอนและใบงานรายสัปดาห์)
 - [แอปประกอบการบรรยาย Café Order](#แอปประกอบการบรรยาย-café-order)
+- [โปรเจกต์ตั้งต้นของใบงาน Campus Activity](#โปรเจกต์ตั้งต้นของใบงาน-campus-activity)
 - [ตำราและเอกสารอ้างอิง](#ตำราและเอกสารอ้างอิง)
 
 ## ข้อมูลรายวิชา
@@ -116,28 +117,28 @@
 
 ## เอกสารการสอนและใบงานรายสัปดาห์
 
-ไฟล์ทั้งหมดอยู่ในโฟลเดอร์ [`weeks/`](weeks) แยกตามสัปดาห์ เอกสารประกอบการสอนประกอบด้วยใบเตรียมการสอน เนื้อหา แบบฝึกหัดท้ายบท และเอกสารอ้างอิง ส่วนใบงานมีเกณฑ์การให้คะแนนอยู่ท้ายใบงาน คอลัมน์โค้ดแอปลิงก์ไปโค้ดของแอป Café Order ที่ใช้สาธิตในสัปดาห์นั้น
+ไฟล์ทั้งหมดอยู่ในโฟลเดอร์ [`weeks/`](weeks) แยกตามสัปดาห์ เอกสารประกอบการสอนประกอบด้วยใบเตรียมการสอน เนื้อหา แบบฝึกหัดท้ายบท และเอกสารอ้างอิง ส่วนใบงานมีเกณฑ์การให้คะแนนอยู่ท้ายใบงาน คอลัมน์ Café Order ลิงก์ไปโค้ดของแอปที่ใช้สาธิตในการบรรยายสัปดาห์นั้น ส่วนคอลัมน์ Campus Activity ลิงก์ไปโปรเจกต์ตั้งต้นของใบงาน (เพิ่มให้ก่อนคาบปฏิบัติของแต่ละสัปดาห์)
 
-| สัปดาห์ | หัวข้อ | เอกสารการสอน | ใบงาน | โค้ดแอป |
-|:---:|---|:---:|:---:|:---:|
-| 1 | 1.1 หลักการของโปรแกรมประยุกต์บนอุปกรณ์เคลื่อนที่และเครื่องมือพัฒนา | [Lec‑01](weeks/week-01/ENGCE307_W01_lecture.pdf) | [ใบ⁠งาน‑1](weeks/week-01/ENGCE307_Lab01.pdf) | [w01](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w01) |
-| 2 | 1.2 ภาษา Dart สำหรับการพัฒนาโปรแกรมประยุกต์ | [Lec‑02](weeks/week-02/ENGCE307_W02_lecture.pdf) | [ใบ⁠งาน‑2](weeks/week-02/ENGCE307_Lab02.pdf) | [w02](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w02) |
-| 3 | 2.1 วิดเจ็ตและโครงสร้างของโปรแกรมประยุกต์ Flutter | [Lec‑03](weeks/week-03/ENGCE307_W03_lecture.pdf) | [ใบ⁠งาน‑3](weeks/week-03/ENGCE307_Lab03.pdf) | [w03](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w03) |
-| 4 | 2.2 การจัดวางเลย์เอาต์ | [Lec‑04](weeks/week-04/ENGCE307_W04_lecture.pdf) | [ใบ⁠งาน‑4](weeks/week-04/ENGCE307_Lab04.pdf) | [w04](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w04) |
-| 5 | 2.3 การรับข้อมูลจากผู้ใช้และวิดเจ็ตแบบมีสถานะ | [Lec‑05](weeks/week-05/ENGCE307_W05_lecture.pdf) | [ใบ⁠งาน‑5](weeks/week-05/ENGCE307_Lab05.pdf) | [w05](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w05) |
-| 6 | 2.4 การนำทางระหว่างหน้าจอและการออกแบบที่ปรับตามหน้าจอ | [Lec‑06](weeks/week-06/ENGCE307_W06_lecture.pdf) | [ใบ⁠งาน‑6](weeks/week-06/ENGCE307_Lab06.pdf) | [w06](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w06) |
-| 7 | 2.5 ธีม แอนิเมชัน และการเข้าถึง | [Lec‑07](weeks/week-07/ENGCE307_W07_lecture.pdf) | [ใบ⁠งาน‑7](weeks/week-07/ENGCE307_Lab07.pdf) | [w07](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w07) |
-| 8 | 3.1 การจัดการสถานะของโปรแกรมประยุกต์ | [Lec‑08](weeks/week-08/ENGCE307_W08_lecture.pdf) | [ใบ⁠งาน‑8](weeks/week-08/ENGCE307_Lab08.pdf) | [w08](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w08) |
-| 9 | **สอบกลางภาค** | [Lec‑09](weeks/week-09/ENGCE307_W09_lecture.pdf) | — | — |
-| 10 | 3.2 สถาปัตยกรรมโปรแกรมประยุกต์และการจัดเก็บข้อมูลในเครื่อง | [Lec‑10](weeks/week-10/ENGCE307_W10_lecture.pdf) | [ใบ⁠งาน‑9](weeks/week-10/ENGCE307_Lab09.pdf) | [w10](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w10) |
-| 11 | 4.1 การเชื่อมต่อเครือข่ายและเว็บเซอร์วิส | [Lec‑11](weeks/week-11/ENGCE307_W11_lecture.pdf) | [ใบ⁠งาน‑10](weeks/week-11/ENGCE307_Lab10.pdf) | [w11](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w11) |
-| 12 | 4.2 บริการคลาวด์สำหรับโปรแกรมประยุกต์บนอุปกรณ์เคลื่อนที่ | [Lec‑12](weeks/week-12/ENGCE307_W12_lecture.pdf) | [ใบ⁠งาน‑11](weeks/week-12/ENGCE307_Lab11.pdf) | [w12](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w12) |
-| 13 | 4.3 การเชื่อมต่อกับฮาร์ดแวร์และแพลตฟอร์มของอุปกรณ์ | [Lec‑13](weeks/week-13/ENGCE307_W13_lecture.pdf) | [ใบ⁠งาน‑12](weeks/week-13/ENGCE307_Lab12.pdf) | [w13](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w13) |
-| 14 | 5.1 การจำลอง การดีบัก และการทดสอบโปรแกรมประยุกต์ | [Lec‑14](weeks/week-14/ENGCE307_W14_lecture.pdf) | [ใบ⁠งาน‑13](weeks/week-14/ENGCE307_Lab13.pdf) | [w14](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w14) |
-| 15 | 6.1 ประสิทธิภาพ ความปลอดภัย และการเผยแพร่โปรแกรมประยุกต์ | [Lec‑15](weeks/week-15/ENGCE307_W15_lecture.pdf) | [ใบ⁠งาน‑14](weeks/week-15/ENGCE307_Lab14.pdf) | [w15](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w15) |
-| 16 | 6.2 แนวโน้มเทคโนโลยีและการบูรณาการโครงงานโปรแกรมประยุกต์ | [Lec‑16](weeks/week-16/ENGCE307_W16_lecture.pdf) | [ใบ⁠งาน‑15](weeks/week-16/ENGCE307_Lab15.pdf) | [w16](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w16) |
-| 17 | **ทบทวนบทเรียน** | [Lec‑17](weeks/week-17/ENGCE307_W17_lecture.pdf) | — | — |
-| 18 | **สอบปลายภาค** | [Lec‑18](weeks/week-18/ENGCE307_W18_lecture.pdf) | — | — |
+| สัปดาห์ | หัวข้อ | เอกสารการสอน | ใบงาน | Café Order | Campus Activity |
+|:---:|---|:---:|:---:|:---:|:---:|
+| 1 | 1.1 หลักการของโปรแกรมประยุกต์บนอุปกรณ์เคลื่อนที่และเครื่องมือพัฒนา | [Lec‑01](weeks/week-01/ENGCE307_W01_lecture.pdf) | [ใบ⁠งาน‑1](weeks/week-01/ENGCE307_Lab01.pdf) | [w01](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w01) | [w01‑start](https://github.com/Piyaphol-Rmutl/campus-activity/releases/tag/w01-start) |
+| 2 | 1.2 ภาษา Dart สำหรับการพัฒนาโปรแกรมประยุกต์ | [Lec‑02](weeks/week-02/ENGCE307_W02_lecture.pdf) | [ใบ⁠งาน‑2](weeks/week-02/ENGCE307_Lab02.pdf) | [w02](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w02) | [w02‑start](https://github.com/Piyaphol-Rmutl/campus-activity/releases/tag/w02-start) |
+| 3 | 2.1 วิดเจ็ตและโครงสร้างของโปรแกรมประยุกต์ Flutter | [Lec‑03](weeks/week-03/ENGCE307_W03_lecture.pdf) | [ใบ⁠งาน‑3](weeks/week-03/ENGCE307_Lab03.pdf) | [w03](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w03) | [w03‑start](https://github.com/Piyaphol-Rmutl/campus-activity/releases/tag/w03-start) |
+| 4 | 2.2 การจัดวางเลย์เอาต์ | [Lec‑04](weeks/week-04/ENGCE307_W04_lecture.pdf) | [ใบ⁠งาน‑4](weeks/week-04/ENGCE307_Lab04.pdf) | [w04](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w04) | — |
+| 5 | 2.3 การรับข้อมูลจากผู้ใช้และวิดเจ็ตแบบมีสถานะ | [Lec‑05](weeks/week-05/ENGCE307_W05_lecture.pdf) | [ใบ⁠งาน‑5](weeks/week-05/ENGCE307_Lab05.pdf) | [w05](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w05) | — |
+| 6 | 2.4 การนำทางระหว่างหน้าจอและการออกแบบที่ปรับตามหน้าจอ | [Lec‑06](weeks/week-06/ENGCE307_W06_lecture.pdf) | [ใบ⁠งาน‑6](weeks/week-06/ENGCE307_Lab06.pdf) | [w06](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w06) | — |
+| 7 | 2.5 ธีม แอนิเมชัน และการเข้าถึง | [Lec‑07](weeks/week-07/ENGCE307_W07_lecture.pdf) | [ใบ⁠งาน‑7](weeks/week-07/ENGCE307_Lab07.pdf) | [w07](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w07) | — |
+| 8 | 3.1 การจัดการสถานะของโปรแกรมประยุกต์ | [Lec‑08](weeks/week-08/ENGCE307_W08_lecture.pdf) | [ใบ⁠งาน‑8](weeks/week-08/ENGCE307_Lab08.pdf) | [w08](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w08) | — |
+| 9 | **สอบกลางภาค** | [Lec‑09](weeks/week-09/ENGCE307_W09_lecture.pdf) | — | — | — |
+| 10 | 3.2 สถาปัตยกรรมโปรแกรมประยุกต์และการจัดเก็บข้อมูลในเครื่อง | [Lec‑10](weeks/week-10/ENGCE307_W10_lecture.pdf) | [ใบ⁠งาน‑9](weeks/week-10/ENGCE307_Lab09.pdf) | [w10](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w10) | — |
+| 11 | 4.1 การเชื่อมต่อเครือข่ายและเว็บเซอร์วิส | [Lec‑11](weeks/week-11/ENGCE307_W11_lecture.pdf) | [ใบ⁠งาน‑10](weeks/week-11/ENGCE307_Lab10.pdf) | [w11](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w11) | — |
+| 12 | 4.2 บริการคลาวด์สำหรับโปรแกรมประยุกต์บนอุปกรณ์เคลื่อนที่ | [Lec‑12](weeks/week-12/ENGCE307_W12_lecture.pdf) | [ใบ⁠งาน‑11](weeks/week-12/ENGCE307_Lab11.pdf) | [w12](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w12) | — |
+| 13 | 4.3 การเชื่อมต่อกับฮาร์ดแวร์และแพลตฟอร์มของอุปกรณ์ | [Lec‑13](weeks/week-13/ENGCE307_W13_lecture.pdf) | [ใบ⁠งาน‑12](weeks/week-13/ENGCE307_Lab12.pdf) | [w13](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w13) | — |
+| 14 | 5.1 การจำลอง การดีบัก และการทดสอบโปรแกรมประยุกต์ | [Lec‑14](weeks/week-14/ENGCE307_W14_lecture.pdf) | [ใบ⁠งาน‑13](weeks/week-14/ENGCE307_Lab13.pdf) | [w14](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w14) | — |
+| 15 | 6.1 ประสิทธิภาพ ความปลอดภัย และการเผยแพร่โปรแกรมประยุกต์ | [Lec‑15](weeks/week-15/ENGCE307_W15_lecture.pdf) | [ใบ⁠งาน‑14](weeks/week-15/ENGCE307_Lab14.pdf) | [w15](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w15) | — |
+| 16 | 6.2 แนวโน้มเทคโนโลยีและการบูรณาการโครงงานโปรแกรมประยุกต์ | [Lec‑16](weeks/week-16/ENGCE307_W16_lecture.pdf) | [ใบ⁠งาน‑15](weeks/week-16/ENGCE307_Lab15.pdf) | [w16](https://github.com/Piyaphol-Rmutl/cafe-order/releases/tag/w16) | — |
+| 17 | **ทบทวนบทเรียน** | [Lec‑17](weeks/week-17/ENGCE307_W17_lecture.pdf) | — | — | — |
+| 18 | **สอบปลายภาค** | [Lec‑18](weeks/week-18/ENGCE307_W18_lecture.pdf) | — | — | — |
 
 ## แอปประกอบการบรรยาย Café Order
 
@@ -146,6 +147,15 @@
 - ดาวน์โหลดโค้ดของสัปดาห์: หน้า [Releases](https://github.com/Piyaphol-Rmutl/cafe-order/releases) เลือกสัปดาห์แล้วกด **Source code (zip)** หรือ `git clone` แล้ว `git checkout w07`
 - ดูว่าสัปดาห์นี้เปลี่ยนอะไรจากสัปดาห์ก่อน: ตาราง "โค้ดประจำสัปดาห์" ใน [README ของแอป](https://github.com/Piyaphol-Rmutl/cafe-order#โค้ดประจำสัปดาห์-สำหรับผู้เรียน)
 - ทดสอบกับ Flutter 3.50.1 (Dart 3.14) รันด้วย `flutter pub get` แล้ว `flutter run`
+
+## โปรเจกต์ตั้งต้นของใบงาน Campus Activity
+
+แอปกิจกรรมนักศึกษาที่นักศึกษาพัฒนาต่อเนื่องในใบงานที่ 1–14 โค้ดอยู่ที่ [Piyaphol-Rmutl/campus-activity](https://github.com/Piyaphol-Rmutl/campus-activity) แต่ละสัปดาห์เป็นแท็ก Git `wNN-start` (`NN` คือเลขสัปดาห์ ไม่ใช่เลขใบงาน) ผู้สอนจะเพิ่มสัปดาห์ใหม่ก่อนคาบปฏิบัติของสัปดาห์นั้น
+
+- โปรเจกต์ตั้งต้น = ผลงานที่สมบูรณ์ของใบงานก่อนหน้า + โครงของงานใหม่ ตำแหน่งที่ต้องเขียนมีคอมเมนต์ `TODO(wNN)` กำกับ
+- ใช้โปรเจกต์ของตนเองจากใบงานก่อนต่อ หรือเริ่มจากโปรเจกต์ตั้งต้นก็ได้
+- ดาวน์โหลด: หน้า [Releases](https://github.com/Piyaphol-Rmutl/campus-activity/releases) เลือกสัปดาห์แล้วกด **Source code (zip)** แต่ละ Release บอกสิ่งที่ต้องเขียนและจำนวนเทสต์ที่ยังไม่ผ่านตอนเริ่ม
+- เก็บโปรเจกต์ไว้ในพาธที่ไม่มีอักษรไทยหรือช่องว่าง แล้วรัน `flutter pub get` (ตั้งแต่สัปดาห์ 2 รัน `dart pub get` ใน `packages/activity_core` ด้วย)
 
 ## ตำราและเอกสารอ้างอิง
 
